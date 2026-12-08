@@ -121,7 +121,7 @@ window.SITE = {
     { when: "2026 —", title: "Member of Technical Staff, AI Researcher", org: "Nuance Labs", note: "Interactive audio-visual foundation models for natural, real-time human–AI conversation." },
     { when: "2026", title: "Applied Scientist, Alexa for Shopping", org: "Amazon", note: "Post-training LLMs for personalized shopping." },
     { when: "2025 – 2026", title: "Applied Scientist, AGI-Foundations", org: "Amazon", note: "Post-training, RL and pre-training data recipes for multimodal speech foundation models (Nova 2 Sonic, Nova 2 Omni). Unified semantic-acoustic speech tokenizer; on-policy RL framework improving speech-generation text faithfulness by 65%; speech-to-speech eval gym; multilingual code-switching." },
-    { when: "2024", title: "Applied Research Intern", org: "Capital One", note: "Generative modeling for time-series data." },
+    { when: "2024", title: "Applied Research Intern, AI Foundations", org: "Capital One", note: "Generative modeling for time-series data." },
     { when: "2023, 2024", title: "Applied Scientist II Intern", org: "Amazon Lab126", note: "Generative AI for audio and multimodal media synthesis; diffusion models." },
     { when: "2021", title: "Ph.D. Research Intern", org: "XPENG", note: "State-space estimation for localization in autonomous driving." },
     { when: "2017 – 2019", title: "Senior Engineer", org: "MaxLinear", note: "Signal processing and adaptive learning algorithms for 5G communication devices." },
