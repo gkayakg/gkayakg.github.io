@@ -27,8 +27,6 @@ window.SITE = {
     { label: "CV", href: "", icon: "cv" } // TODO: e.g. "assets/cv.pdf"
   ],
 
-  scholarStats: { citations: 670, hIndex: 8, i10: 8, asOf: "Dec 2026" },
-
   news: [
     { date: "Oct 2026", text: "Joined <strong>Nuance Labs</strong> as a Member of Technical Staff." },
     { date: "2026", text: "Paper on log-likelihood guided rewards for audio question answering accepted at <em>ICASSP 2026</em>." },

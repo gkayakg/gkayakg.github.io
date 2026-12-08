@@ -27,17 +27,15 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6;font-optical-sizing:auto}
 a{color:var(--accent);text-decoration:none;text-underline-offset:3px}
 a:hover{text-decoration:underline}
-.wrap{max-width:1100px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:280px 1fr;gap:72px}
+.wrap{max-width:1100px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:320px 1fr;gap:64px}
 aside{position:sticky;top:56px;align-self:start}
 .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:40px;font-weight:500;margin-bottom:24px;border:1px solid var(--rule)}
-h1{font-size:34px;line-height:1.15;font-weight:500;margin:0 0 8px;letter-spacing:-.01em}
+h1{font-size:26px;white-space:nowrap;line-height:1.15;font-weight:500;margin:0 0 8px;letter-spacing:-.01em}
 .role{color:var(--ink-2);margin:0 0 20px;font-size:18px;line-height:1.4}
 .links{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:6px}
 .links a{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--ink-2)}
 .links a:hover{color:var(--accent);text-decoration:none}
 .links svg{width:16px;height:16px;flex:none}
-.stats{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:repeat(3,auto);gap:4px 16px;justify-content:start}
-.stats b{display:block;font-size:20px;color:var(--ink);font-weight:500;font-family:var(--serif)}
 .theme{margin-top:20px;background:none;border:1px solid var(--rule);color:var(--ink-3);font-family:var(--mono);font-size:12px;padding:6px 10px;border-radius:6px;cursor:pointer}
 .theme:hover{color:var(--ink)}
 main section{margin-bottom:64px}
@@ -73,6 +71,7 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 @media (max-width:860px){
   .wrap{grid-template-columns:1fr;gap:40px;padding:40px 16px}
   aside{position:static}
+  h1{font-size:min(26px,6.6vw)}
   .avatar{width:88px;height:88px;font-size:30px}
   .links{flex-direction:row;flex-wrap:wrap;gap:8px 18px}
   body{font-size:18px}
@@ -111,13 +110,11 @@ const icon = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]||''}</
 const initials = S.name.split(' ').filter((w,i,a)=>i===0||i===a.length-1).map(w=>w[0]).join('');
 
 // Sidebar
-const st = S.scholarStats;
 $('side').innerHTML = `
   ${S.photo ? `<img class="avatar" src="${esc(S.photo)}" alt="${esc(S.name)}">` : `<div class="avatar" aria-hidden="true">${initials}</div>`}
   <h1>${esc(S.name)}</h1>
   <p class="role">${esc(S.role)}${S.org?`<br>${S.orgUrl?`<a href="${esc(S.orgUrl)}">${esc(S.org)}</a>`:esc(S.org)}`:''}${S.location?`<br><span style="color:var(--ink-3)">${esc(S.location)}</span>`:''}</p>
   <ul class="links">${S.links.filter(l=>l.href).map(l=>`<li><a href="${esc(l.href)}" ${l.href.startsWith('http')?'target="_blank" rel="noopener"':''}>${icon(l.icon)}${esc(l.label)}</a></li>`).join('')}</ul>
-  ${st ? `<div class="stats" title="Google Scholar, ${esc(st.asOf)}"><span><b>${st.citations}</b>citations</span><span><b>${st.hIndex}</b>h-index</span><span><b>${st.i10}</b>i10</span></div>`:''}
   <button class="theme" id="theme" type="button">◐ theme</button>`;
 
 $('bio').innerHTML = S.bio.map(p=>`<p>${p}</p>`).join('');
