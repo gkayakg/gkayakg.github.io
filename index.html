@@ -157,7 +157,7 @@ $('pubbar').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 $('publist').addEventListener('click',e=>{const b=e.target.closest('button[data-bib]');if(!b)return;const el=$('bib-'+b.dataset.bib);el.hidden=!el.hidden;});
 renderPubs();
 
-const cv = items => items.map(x=>`<li><span class="when">${esc(x.when)}</span><div><div class="t">${esc(x.title)}</div><div class="o">${esc(x.org)}</div>${x.note?`<div class="n">${esc(x.note)}</div>`:''}</div></li>`).join('');
+const cv = items => items.map(x=>`<li><span class="when">${esc(x.when)}</span><div><div class="t">${esc(x.title)}</div><div class="o">${esc(x.org)}</div>${x.note?`<div class="n">${x.note}</div>`:''}</div></li>`).join('');
 $('experience').innerHTML = cv(S.experience);
 $('education').innerHTML = cv(S.education);
 $('honors').innerHTML = (S.honors||[]).map(x=>`<li><span class="when">${esc(x.when)}</span><div>${esc(x.title)}</div></li>`).join('');
