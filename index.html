@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganesh R. Kini</title>
+<meta name="description" content="Ganesh Ramachandra Kini — machine learning researcher working on foundation models, representation geometry and learning theory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f5f0; --surface:#fffdf8; --ink:#1d1b18; --ink-2:#55514a; --ink-3:#8a857b;
+  --rule:#e3ded3; --accent:#1f5f5b; --accent-soft:#e2eeec; --mark:#f3e7c9;
+  --serif:"Newsreader",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141412; --surface:#1b1b18; --ink:#ece8df; --ink-2:#b4aea3; --ink-3:#7f7a70;
+  --rule:#2d2c28; --accent:#7cc4bc; --accent-soft:#1f2f2d; --mark:#3a3322;
+}}
+:root[data-theme="dark"]{
+  --bg:#141412; --surface:#1b1b18; --ink:#ece8df; --ink-2:#b4aea3; --ink-3:#7f7a70;
+  --rule:#2d2c28; --accent:#7cc4bc; --accent-soft:#1f2f2d; --mark:#3a3322;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--accent);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:280px 1fr;gap:72px}
+aside{position:sticky;top:56px;align-self:start}
+.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:40px;font-weight:500;margin-bottom:24px;border:1px solid var(--rule)}
+h1{font-size:34px;line-height:1.15;font-weight:500;margin:0 0 8px;letter-spacing:-.01em}
+.role{color:var(--ink-2);margin:0 0 20px;font-size:18px;line-height:1.4}
+.links{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:6px}
+.links a{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.links a:hover{color:var(--accent);text-decoration:none}
+.links svg{width:16px;height:16px;flex:none}
+.stats{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:repeat(3,auto);gap:4px 16px;justify-content:start}
+.stats b{display:block;font-size:20px;color:var(--ink);font-weight:500;font-family:var(--serif)}
+.theme{margin-top:20px;background:none;border:1px solid var(--rule);color:var(--ink-3);font-family:var(--mono);font-size:12px;padding:6px 10px;border-radius:6px;cursor:pointer}
+.theme:hover{color:var(--ink)}
+main section{margin-bottom:64px}
+h2{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 20px;display:flex;align-items:center;gap:16px}
+h2::after{content:"";flex:1;height:1px;background:var(--rule)}
+.bio p{margin:0 0 16px;font-size:20px}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.news{list-style:none;padding:0;margin:0}
+.news li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:6px 0}
+.news time{font-family:var(--mono);font-size:13px;color:var(--ink-3);padding-top:3px}
+.pubbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.pubbar button{font-family:var(--mono);font-size:12px;padding:6px 12px;border-radius:6px;border:1px solid var(--rule);background:var(--surface);color:var(--ink-2);cursor:pointer}
+.pubbar button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.year{font-family:var(--mono);font-size:13px;color:var(--ink-3);margin:28px 0 8px}
+.pub{padding:16px 0;border-bottom:1px solid var(--rule)}
+.pub:last-child{border-bottom:0}
+.pub h3{font-size:20px;font-weight:500;line-height:1.35;margin:0 0 4px}
+.pub .au{color:var(--ink-2);font-size:17px;margin:0}
+.pub .au .me{color:var(--ink);font-weight:600;background:linear-gradient(transparent 60%,var(--mark) 60%)}
+.pub .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:8px;font-family:var(--mono);font-size:12px}
+.venue{color:var(--accent);font-weight:500}
+.pub .meta a,.pub .meta button{color:var(--ink-2);border:1px solid var(--rule);padding:2px 8px;border-radius:4px;background:none;font:inherit;cursor:pointer}
+.pub .meta a:hover,.pub .meta button:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+pre.bib{font-family:var(--mono);font-size:12px;line-height:1.5;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:12px;overflow-x:auto;margin:12px 0 0;white-space:pre}
+.cv{list-style:none;padding:0;margin:0}
+.cv li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:10px 0}
+.cv .when{font-family:var(--mono);font-size:13px;color:var(--ink-3);padding-top:4px}
+.cv .t{font-weight:500}
+.cv .o{color:var(--ink-2)}
+.cv .n{color:var(--ink-3);font-size:16px}
+footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px solid var(--rule);padding-top:20px}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr;gap:40px;padding:40px 16px}
+  aside{position:static}
+  .avatar{width:88px;height:88px;font-size:30px}
+  .links{flex-direction:row;flex-wrap:wrap;gap:8px 18px}
+  body{font-size:18px}
+  .bio p{font-size:18px}
+  .cv li{grid-template-columns:1fr;gap:0}
+  .news li{grid-template-columns:52px 1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside id="side"></aside>
+  <main>
+    <section id="about"><h2>About</h2><div class="bio" id="bio"></div><div class="interests" id="interests"></div></section>
+    <section id="news-s"><h2>News</h2><ul class="news" id="news"></ul></section>
+    <section id="pubs"><h2>Publications</h2><div class="pubbar" id="pubbar"></div><div id="publist"></div></section>
+    <section id="exp"><h2>Experience</h2><ul class="cv" id="experience"></ul></section>
+    <section id="edu"><h2>Education</h2><ul class="cv" id="education"></ul></section>
+    <section id="hon"><h2>Honors</h2><ul class="cv" id="honors"></ul></section>
+    <footer id="foot"></footer>
+  </main>
+</div>
+<script src="data.js"></script>
+<script>
+(function(){
+const S = window.SITE, $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ICONS = {
+  mail:'<path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/>',
+  scholar:'<path d="M12 3 1 9l11 6 9-4.9V17h2V9z M5 13.2v4L12 21l7-3.8v-4L12 17z" fill="currentColor"/>',
+  linkedin:'<path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 7v8h2.5v-8zm1.25-4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zM11 10v8h2.5v-4.2c0-1.2.5-1.9 1.5-1.9s1.4.7 1.4 1.9V18H19v-4.8c0-2.4-1.3-3.4-3-3.4-1.2 0-2 .6-2.4 1.2V10z" fill="currentColor"/>',
+  github:'<path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z" fill="currentColor"/>',
+  cv:'<path d="M6 2h9l5 5v15H6z M14 2v6h6 M9 13h8 M9 17h8" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+};
+const icon = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]||''}</svg>`;
+const initials = S.name.split(' ').filter((w,i,a)=>i===0||i===a.length-1).map(w=>w[0]).join('');
+
+// Sidebar
+const st = S.scholarStats;
+$('side').innerHTML = `
+  ${S.photo ? `<img class="avatar" src="${esc(S.photo)}" alt="${esc(S.name)}">` : `<div class="avatar" aria-hidden="true">${initials}</div>`}
+  <h1>${esc(S.name)}</h1>
+  <p class="role">${esc(S.role)}${S.org?`<br>${esc(S.org)}`:''}${S.location?`<br><span style="color:var(--ink-3)">${esc(S.location)}</span>`:''}</p>
+  <ul class="links">${S.links.filter(l=>l.href).map(l=>`<li><a href="${esc(l.href)}" ${l.href.startsWith('http')?'target="_blank" rel="noopener"':''}>${icon(l.icon)}${esc(l.label)}</a></li>`).join('')}</ul>
+  ${st ? `<div class="stats" title="Google Scholar, ${esc(st.asOf)}"><span><b>${st.citations}</b>citations</span><span><b>${st.hIndex}</b>h-index</span><span><b>${st.i10}</b>i10</span></div>`:''}
+  <button class="theme" id="theme" type="button">◐ theme</button>`;
+
+$('bio').innerHTML = S.bio.map(p=>`<p>${p}</p>`).join('');
+$('interests').innerHTML = S.interests.map(i=>`<span class="chip">${esc(i)}</span>`).join('');
+$('news').innerHTML = S.news.map(n=>`<li><time>${esc(n.date)}</time><span>${n.text}</span></li>`).join('');
+
+// Publications
+const meRe = new RegExp('(' + ['G\\. R\\. Kini','G\\. Ramachandra Kini','Ganesh R(?:amachandra|\\.)? Kini'].join('|') + ')','g');
+const allTags = [...new Set(S.publications.flatMap(p=>p.tags||[]))];
+let view = 'selected';
+function bibtex(p,i){
+  const first = p.authors.split(',')[0].trim().split(' ').pop().toLowerCase();
+  const key = first + p.year + p.title.split(' ')[0].toLowerCase().replace(/\W/g,'');
+  const kind = p.type==='journal'?'article':p.type==='thesis'?'phdthesis':'inproceedings';
+  const field = p.type==='journal'?'journal':p.type==='thesis'?'school':'booktitle';
+  const au = p.authors.replace(/, et al\.?$/,' and others').split(/,\s*/).join(' and ');
+  return `@${kind}{${key},\n  title = {${p.title}},\n  author = {${au}},\n  ${field} = {${p.venue}},\n  year = {${p.year}}\n}`;
+}
+function pubHTML(p,i){
+  const links = Object.entries(p.links||{}).map(([k,v])=>`<a href="${esc(v)}" target="_blank" rel="noopener">${k}</a>`).join('');
+  return `<article class="pub">
+    <h3>${esc(p.title)}</h3>
+    <p class="au">${esc(p.authors).replace(meRe,'<span class="me">$1</span>')}</p>
+    <div class="meta"><span class="venue">${esc(p.venue)}</span>${links}<button type="button" data-bib="${i}">bibtex</button></div>
+    <pre class="bib" id="bib-${i}" hidden>${esc(bibtex(p,i))}</pre>
+  </article>`;
+}
+function renderPubs(){
+  const btns = [['selected','Selected'],['all','All'],...allTags.map(t=>['tag:'+t,t])];
+  $('pubbar').innerHTML = btns.map(([k,l])=>`<button type="button" data-view="${esc(k)}" aria-pressed="${view===k}">${esc(l)}</button>`).join('');
+  let list = S.publications.map((p,i)=>({p,i}));
+  if (view==='selected') list = list.filter(x=>x.p.selected);
+  else if (view.startsWith('tag:')) list = list.filter(x=>(x.p.tags||[]).includes(view.slice(4)));
+  if (view==='selected') { $('publist').innerHTML = list.map(x=>pubHTML(x.p,x.i)).join(''); return; }
+  let html='', yr=null;
+  list.forEach(x=>{ if(x.p.year!==yr){ yr=x.p.year; html+=`<div class="year">${yr}</div>`; } html+=pubHTML(x.p,x.i); });
+  $('publist').innerHTML = html;
+}
+$('pubbar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.view;renderPubs();});
+$('publist').addEventListener('click',e=>{const b=e.target.closest('button[data-bib]');if(!b)return;const el=$('bib-'+b.dataset.bib);el.hidden=!el.hidden;});
+renderPubs();
+
+const cv = items => items.map(x=>`<li><span class="when">${esc(x.when)}</span><div><div class="t">${esc(x.title)}</div><div class="o">${esc(x.org)}</div>${x.note?`<div class="n">${esc(x.note)}</div>`:''}</div></li>`).join('');
+$('experience').innerHTML = cv(S.experience);
+$('education').innerHTML = cv(S.education);
+$('honors').innerHTML = (S.honors||[]).map(x=>`<li><span class="when">${esc(x.when)}</span><div>${esc(x.title)}</div></li>`).join('');
+$('foot').textContent = `© ${new Date().getFullYear()} ${S.name}`;
+
+// Theme toggle
+const root = document.documentElement;
+try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch(e){}
+$('theme').addEventListener('click',()=>{
+  const dark = root.dataset.theme ? root.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch(e){}
+});
+})();
+</script>
+</body>
+</html>
