@@ -16,7 +16,7 @@ window.SITE = {
   bio: [
     "I'm a Member of Technical Staff at <a href=\"https://nuancelabs.ai\"><strong>Nuance Labs</strong></a>, where I work on interactive audio-visual foundation models for natural, real-time human–AI conversation (<a href=\"https://app.nuancelabs.ai\">talk to our avatars live</a>). Before that I was an Applied Scientist at <strong>Amazon AGI</strong>, working on large-scale multimodal foundation models for conversational speech, and contributed to <strong>Amazon Nova 2 Sonic</strong>, <strong>Nova 2 Omni</strong>, and other speech projects.",
     "My recent work spans the whole model lifecycle: unified semantic-acoustic speech tokenizers, on-policy RL for speech-generation faithfulness and speech recognition, multilingual code-switching, uncertainty-aware multimodal LLMs, and scalable evaluation and simulation for conversational AI. I like research that is scientifically grounded and holds up at production scale.",
-    "I received my Ph.D. in Electrical and Computer Engineering from <strong>UC Santa Barbara</strong>, advised by Christos Thrampoulidis and Ramtin Pedarsani, studying the theoretical foundations of deep learning: neural collapse, representation geometry, and learning under data imbalance. Before that I earned my M.E. in Telecommunication at the <strong>Indian Institute of Science</strong>, where I worked on information and coding theory."
+    "I received my Ph.D. in Electrical and Computer Engineering from <strong>UC Santa Barbara</strong>, advised by Christos Thrampoulidis and Ramtin Pedarsani, studying the theoretical foundations of deep learning: neural collapse, representation geometry, and learning under data imbalance. Before that I earned my M.E. at the <strong>Indian Institute of Science</strong>, where I worked on information and coding theory."
   ],
 
   links: [
@@ -129,7 +129,7 @@ window.SITE = {
   ],
   education: [
     { when: "2019 – 2024", title: "Ph.D., Electrical & Computer Engineering", org: "University of California, Santa Barbara", note: "Advisors: Christos Thrampoulidis, Ramtin Pedarsani" },
-    { when: "2015 – 2017", title: "M.E., Telecommunication", org: "Indian Institute of Science, Bangalore", note: "Institute Gold Medal (Prof. S. V. C. Aiya Medal) for best M.E. student" },
+    { when: "2015 – 2017", title: "M.E.", org: "Indian Institute of Science, Bangalore", note: "Institute Gold Medal (Prof. S. V. C. Aiya Medal) for best M.E. student" },
     { when: "2011 – 2015", title: "B.E., Electronics & Communication", org: "PES Institute of Technology, Bangalore", note: "" }
   ],
   honors: [
