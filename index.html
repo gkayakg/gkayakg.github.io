@@ -115,7 +115,7 @@ const st = S.scholarStats;
 $('side').innerHTML = `
   ${S.photo ? `<img class="avatar" src="${esc(S.photo)}" alt="${esc(S.name)}">` : `<div class="avatar" aria-hidden="true">${initials}</div>`}
   <h1>${esc(S.name)}</h1>
-  <p class="role">${esc(S.role)}${S.org?`<br>${esc(S.org)}`:''}${S.location?`<br><span style="color:var(--ink-3)">${esc(S.location)}</span>`:''}</p>
+  <p class="role">${esc(S.role)}${S.org?`<br>${S.orgUrl?`<a href="${esc(S.orgUrl)}">${esc(S.org)}</a>`:esc(S.org)}`:''}${S.location?`<br><span style="color:var(--ink-3)">${esc(S.location)}</span>`:''}</p>
   <ul class="links">${S.links.filter(l=>l.href).map(l=>`<li><a href="${esc(l.href)}" ${l.href.startsWith('http')?'target="_blank" rel="noopener"':''}>${icon(l.icon)}${esc(l.label)}</a></li>`).join('')}</ul>
   ${st ? `<div class="stats" title="Google Scholar, ${esc(st.asOf)}"><span><b>${st.citations}</b>citations</span><span><b>${st.hIndex}</b>h-index</span><span><b>${st.i10}</b>i10</span></div>`:''}
   <button class="theme" id="theme" type="button">◐ theme</button>`;

@@ -7,13 +7,14 @@ window.SITE = {
   meName: ["GR Kini", "Ganesh Ramachandra Kini", "Ganesh R. Kini", "G. R. Kini", "Ganesh Kini"],
   role: "Member of Technical Staff",
   org: "Nuance Labs",
+  orgUrl: "https://nuancelabs.ai",
   location: "Seattle, WA",
   photo: "", // e.g. "assets/headshot.jpg" — leave empty to show initials
   interests: ["Multimodal foundation models", "Conversational speech AI", "Post-training & RL", "Speech tokenizers", "Representation learning", "Learning theory"],
 
   // Edit freely.
   bio: [
-    "I'm a Member of Technical Staff and AI researcher at <strong>Nuance Labs</strong>. Before that I was an Applied Scientist at <strong>Amazon AGI</strong>, working on large-scale multimodal foundation models for conversational speech, and contributed to <strong>Amazon Nova 2 Sonic</strong> and <strong>Nova 2 Omni</strong>.",
+    "I'm a Member of Technical Staff at <a href=\"https://nuancelabs.ai\"><strong>Nuance Labs</strong></a>, where I work on interactive audio-visual foundation models for natural, real-time human–AI conversation (<a href=\"https://app.nuancelabs.ai\">meet our AIs</a>). Before that I was an Applied Scientist at <strong>Amazon AGI</strong>, working on large-scale multimodal foundation models for conversational speech, and contributed to <strong>Amazon Nova 2 Sonic</strong> and <strong>Nova 2 Omni</strong>.",
     "My recent work spans the whole model lifecycle: unified semantic-acoustic speech tokenizers, on-policy RL for speech-generation faithfulness and speech recognition, multilingual code-switching, uncertainty-aware multimodal LLMs, and scalable evaluation and simulation for conversational AI. I like research that is scientifically grounded and holds up at production scale.",
     "I received my Ph.D. in Electrical and Computer Engineering from <strong>UC Santa Barbara</strong>, advised by Christos Thrampoulidis and Ramtin Pedarsani, studying the theoretical foundations of deep learning: neural collapse, representation geometry, and learning under data imbalance. Before that I earned my M.E. at the <strong>Indian Institute of Science</strong>, working on codes for distributed storage (Clay codes, USENIX FAST '18)."
   ],
@@ -119,7 +120,7 @@ window.SITE = {
   ],
 
   experience: [
-    { when: "2026 —", title: "Member of Technical Staff, AI Researcher", org: "Nuance Labs", note: "" },
+    { when: "2026 —", title: "Member of Technical Staff, AI Researcher", org: "Nuance Labs", note: "Interactive audio-visual foundation models for natural, real-time human–AI conversation." },
     { when: "2026", title: "Applied Scientist, Alexa for Shopping", org: "Amazon", note: "Post-training LLMs for personalized shopping." },
     { when: "2025 – 2026", title: "Applied Scientist, AGI-Foundations", org: "Amazon", note: "Post-training, RL and pre-training data recipes for multimodal speech foundation models (Nova 2 Sonic, Nova 2 Omni). Unified semantic-acoustic speech tokenizer; on-policy RL framework improving speech-generation text faithfulness by 65%; speech-to-speech eval gym; multilingual code-switching." },
     { when: "2024", title: "Applied Research Intern", org: "Capital One", note: "Generative modeling for time-series data." },
