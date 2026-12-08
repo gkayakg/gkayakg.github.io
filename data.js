@@ -26,6 +26,16 @@ window.SITE = {
     { label: "CV", href: "", icon: "cv" } // TODO: e.g. "assets/cv.pdf"
   ],
 
+  // Short headline + one line each. Kept general on purpose (no Nuance Labs specifics).
+  highlights: [
+    { big: "Nova 2 Sonic & Omni", text: "Contributed to Amazon's speech-to-speech and omni-modal foundation models: tokenizers, post-training, RL and evaluation." },
+    { big: "+65%", text: "Improvement in text faithfulness of generated speech from an on-policy RL post-training framework I led." },
+    { big: "NeurIPS · ICLR · AISTATS", text: "Theory of deep learning, including first-author NeurIPS and ICLR papers: neural collapse, representation geometry, and learning under imbalance." },
+    { big: "Clay codes", text: "Co-author of an erasure code for distributed storage (USENIX FAST '18)." },
+    { big: "Gold Medal, IISc", text: "Best M.E. student in Telecommunication; Qualcomm Innovation Fellowship finalist." },
+    { big: "Research → production", text: "Now building AI at Nuance Labs; I like work that's both scientifically grounded and shipped." }
+  ],
+
   scholarStats: { citations: 670, hIndex: 8, i10: 8, asOf: "Dec 2026" },
 
   news: [
