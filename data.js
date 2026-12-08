@@ -128,7 +128,7 @@ window.SITE = {
     { when: "2016", title: "Research Intern", org: "NetApp", note: "Evaluated Clay codes for distributed storage (USENIX FAST '18)." }
   ],
   education: [
-    { when: "2019 – 2024", title: "Ph.D., Electrical & Computer Engineering", org: "University of California, Santa Barbara", note: "Advisors: Christos Thrampoulidis, Ramtin Pedarsani" },
+    { when: "2019 – 2024", title: "Ph.D., Machine Learning", org: "University of California, Santa Barbara", note: "Electrical & Computer Engineering · Advisors: Christos Thrampoulidis, Ramtin Pedarsani" },
     { when: "2015 – 2017", title: "M.E.", org: "Indian Institute of Science, Bangalore", note: "Institute Gold Medal (Prof. S. V. C. Aiya Medal) for best M.E. student" },
     { when: "2011 – 2015", title: "B.E., Electronics & Communication", org: "PES Institute of Technology, Bangalore", note: "" }
   ],
