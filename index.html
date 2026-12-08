@@ -46,11 +46,6 @@ h2::after{content:"";flex:1;height:1px;background:var(--rule)}
 .bio p{margin:0 0 16px;font-size:20px}
 .interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chip{font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
-.hl{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
-.hl div{background:var(--surface);padding:20px 22px}
-.hl b{display:block;font-size:28px;font-weight:500;line-height:1.1;color:var(--accent);margin-bottom:6px;letter-spacing:-.01em}
-.hl span{font-size:16px;line-height:1.45;color:var(--ink-2)}
-@media (max-width:560px){.hl{grid-template-columns:1fr}}
 .news{list-style:none;padding:0;margin:0}
 .news li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:6px 0}
 .news time{font-family:var(--mono);font-size:13px;color:var(--ink-3);padding-top:3px}
@@ -92,7 +87,6 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
   <aside id="side"></aside>
   <main>
     <section id="about"><h2>About</h2><div class="bio" id="bio"></div><div class="interests" id="interests"></div></section>
-    <section id="high"><h2>Highlights</h2><div class="hl" id="highlights"></div></section>
     <section id="news-s"><h2>News</h2><ul class="news" id="news"></ul></section>
     <section id="pubs"><h2>Publications</h2><div class="pubbar" id="pubbar"></div><div id="publist"></div></section>
     <section id="exp"><h2>Experience</h2><ul class="cv" id="experience"></ul></section>
@@ -128,8 +122,6 @@ $('side').innerHTML = `
 
 $('bio').innerHTML = S.bio.map(p=>`<p>${p}</p>`).join('');
 $('interests').innerHTML = S.interests.map(i=>`<span class="chip">${esc(i)}</span>`).join('');
-$('highlights').innerHTML = (S.highlights||[]).map(h=>`<div><b>${esc(h.big)}</b><span>${h.text}</span></div>`).join('');
-$('high').hidden = !(S.highlights||[]).length;
 $('news').innerHTML = S.news.map(n=>`<li><time>${esc(n.date)}</time><span>${n.text}</span></li>`).join('');
 
 // Publications
