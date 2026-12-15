@@ -9,7 +9,7 @@ window.SITE = {
   org: "Nuance Labs",
   orgUrl: "https://nuancelabs.ai",
   location: "Seattle, WA",
-  photo: "", // e.g. "assets/headshot.jpg" — leave empty to show initials
+  photo: "assets/headshot.jpg", // e.g. "assets/headshot.jpg" — leave empty to show initials
   interests: ["Multimodal foundation models", "Conversational speech AI", "Post-training & RL", "Speech tokenizers", "Representation learning", "Learning theory"],
 
   // Edit freely.
